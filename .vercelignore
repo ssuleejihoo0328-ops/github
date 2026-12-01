@@ -1,0 +1,17 @@
+tools/
+docs/
+.claude/
+AGENTS.md
+CLAUDE.md
+app/
+components/
+lib/
+public/
+package.json
+pnpm-lock.yaml
+pnpm-workspace.yaml
+next.config.mjs
+next-env.d.ts
+postcss.config.mjs
+components.json
+tsconfig.json
